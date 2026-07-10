@@ -1,0 +1,15 @@
+C:\Users\Sonan\source\repos\Network_Programming\RadioPlayer\RadioPlayBackLibrary\bin\Debug\net8.0\RadioPlayBackLibrary.deps.json
+C:\Users\Sonan\source\repos\Network_Programming\RadioPlayer\RadioPlayBackLibrary\bin\Debug\net8.0\RadioPlayBackLibrary.dll
+C:\Users\Sonan\source\repos\Network_Programming\RadioPlayer\RadioPlayBackLibrary\bin\Debug\net8.0\RadioPlayBackLibrary.pdb
+C:\Users\Sonan\source\repos\Network_Programming\RadioPlayer\RadioPlayBackLibrary\obj\Debug\net8.0\RadioPlayBackLibrary.csproj.AssemblyReference.cache
+C:\Users\Sonan\source\repos\Network_Programming\RadioPlayer\RadioPlayBackLibrary\obj\Debug\net8.0\RadioPlayBackLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sonan\source\repos\Network_Programming\RadioPlayer\RadioPlayBackLibrary\obj\Debug\net8.0\RadioPlayBackLibrary.AssemblyInfoInputs.cache
+C:\Users\Sonan\source\repos\Network_Programming\RadioPlayer\RadioPlayBackLibrary\obj\Debug\net8.0\RadioPlayBackLibrary.AssemblyInfo.cs
+C:\Users\Sonan\source\repos\Network_Programming\RadioPlayer\RadioPlayBackLibrary\obj\Debug\net8.0\RadioPlayBackLibrary.csproj.CoreCompileInputs.cache
+C:\Users\Sonan\source\repos\Network_Programming\RadioPlayer\RadioPlayBackLibrary\obj\Debug\net8.0\RadioPlayBackLibrary.dll
+C:\Users\Sonan\source\repos\Network_Programming\RadioPlayer\RadioPlayBackLibrary\obj\Debug\net8.0\refint\RadioPlayBackLibrary.dll
+C:\Users\Sonan\source\repos\Network_Programming\RadioPlayer\RadioPlayBackLibrary\obj\Debug\net8.0\RadioPlayBackLibrary.pdb
+C:\Users\Sonan\source\repos\Network_Programming\RadioPlayer\RadioPlayBackLibrary\obj\Debug\net8.0\ref\RadioPlayBackLibrary.dll
+C:\Users\Sonan\source\repos\Network_Programming\RadioPlayer\RadioPlayBackLibrary\bin\Debug\net8.0\Utility.dll
+C:\Users\Sonan\source\repos\Network_Programming\RadioPlayer\RadioPlayBackLibrary\bin\Debug\net8.0\Utility.pdb
+C:\Users\Sonan\source\repos\Network_Programming\RadioPlayer\RadioPlayBackLibrary\obj\Debug\net8.0\RadioPla.1B682ED4.Up2Date

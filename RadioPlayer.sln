@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RadioPlayer", "RadioPlayer\RadioPlayer.csproj", "{C04E1E32-DE76-4C85-AF5F-E288613DF62E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RadioBrowserLibrary", "RadioBrowserLibrary\RadioBrowserLibrary.csproj", "{66E9D312-1B12-415C-B500-E3C236DE4993}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Utility", "Utility\Utility.csproj", "{436BF31C-3005-4C67-9EC4-E481D77F044F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RadioPlayBackLibrary", "RadioPlayBackLibrary\RadioPlayBackLibrary.csproj", "{CC129F35-0CE5-477C-B51B-BE8F78F56299}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C04E1E32-DE76-4C85-AF5F-E288613DF62E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C04E1E32-DE76-4C85-AF5F-E288613DF62E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C04E1E32-DE76-4C85-AF5F-E288613DF62E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C04E1E32-DE76-4C85-AF5F-E288613DF62E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{66E9D312-1B12-415C-B500-E3C236DE4993}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{66E9D312-1B12-415C-B500-E3C236DE4993}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{66E9D312-1B12-415C-B500-E3C236DE4993}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{66E9D312-1B12-415C-B500-E3C236DE4993}.Release|Any CPU.Build.0 = Release|Any CPU
+		{436BF31C-3005-4C67-9EC4-E481D77F044F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{436BF31C-3005-4C67-9EC4-E481D77F044F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{436BF31C-3005-4C67-9EC4-E481D77F044F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{436BF31C-3005-4C67-9EC4-E481D77F044F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CC129F35-0CE5-477C-B51B-BE8F78F56299}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CC129F35-0CE5-477C-B51B-BE8F78F56299}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CC129F35-0CE5-477C-B51B-BE8F78F56299}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CC129F35-0CE5-477C-B51B-BE8F78F56299}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {856E39BC-E1AB-45A5-A505-997EC7F06540}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,15 @@
+C:\Users\Sonan\source\repos\Network_Programming\RadioPlayer\RadioBrowserLibrary\obj\Debug\net8.0\RadioBrowserLibrary.csproj.AssemblyReference.cache
+C:\Users\Sonan\source\repos\Network_Programming\RadioPlayer\RadioBrowserLibrary\obj\Debug\net8.0\RadioBrowserLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sonan\source\repos\Network_Programming\RadioPlayer\RadioBrowserLibrary\obj\Debug\net8.0\RadioBrowserLibrary.AssemblyInfoInputs.cache
+C:\Users\Sonan\source\repos\Network_Programming\RadioPlayer\RadioBrowserLibrary\obj\Debug\net8.0\RadioBrowserLibrary.AssemblyInfo.cs
+C:\Users\Sonan\source\repos\Network_Programming\RadioPlayer\RadioBrowserLibrary\obj\Debug\net8.0\RadioBrowserLibrary.csproj.CoreCompileInputs.cache
+C:\Users\Sonan\source\repos\Network_Programming\RadioPlayer\RadioBrowserLibrary\bin\Debug\net8.0\RadioBrowserLibrary.deps.json
+C:\Users\Sonan\source\repos\Network_Programming\RadioPlayer\RadioBrowserLibrary\bin\Debug\net8.0\RadioBrowserLibrary.dll
+C:\Users\Sonan\source\repos\Network_Programming\RadioPlayer\RadioBrowserLibrary\bin\Debug\net8.0\RadioBrowserLibrary.pdb
+C:\Users\Sonan\source\repos\Network_Programming\RadioPlayer\RadioBrowserLibrary\bin\Debug\net8.0\Utility.dll
+C:\Users\Sonan\source\repos\Network_Programming\RadioPlayer\RadioBrowserLibrary\bin\Debug\net8.0\Utility.pdb
+C:\Users\Sonan\source\repos\Network_Programming\RadioPlayer\RadioBrowserLibrary\obj\Debug\net8.0\RadioBro.55C4FBE0.Up2Date
+C:\Users\Sonan\source\repos\Network_Programming\RadioPlayer\RadioBrowserLibrary\obj\Debug\net8.0\RadioBrowserLibrary.dll
+C:\Users\Sonan\source\repos\Network_Programming\RadioPlayer\RadioBrowserLibrary\obj\Debug\net8.0\refint\RadioBrowserLibrary.dll
+C:\Users\Sonan\source\repos\Network_Programming\RadioPlayer\RadioBrowserLibrary\obj\Debug\net8.0\RadioBrowserLibrary.pdb
+C:\Users\Sonan\source\repos\Network_Programming\RadioPlayer\RadioBrowserLibrary\obj\Debug\net8.0\ref\RadioBrowserLibrary.dll

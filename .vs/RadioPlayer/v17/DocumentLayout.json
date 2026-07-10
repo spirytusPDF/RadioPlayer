@@ -1,0 +1,192 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Sonan\\source\\repos\\Network_Programming\\RadioPlayer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C04E1E32-DE76-4C85-AF5F-E288613DF62E}|RadioPlayer\\RadioPlayer.csproj|C:\\Users\\Sonan\\source\\repos\\Network_Programming\\RadioPlayer\\radioplayer\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C04E1E32-DE76-4C85-AF5F-E288613DF62E}|RadioPlayer\\RadioPlayer.csproj|solutionrelative:radioplayer\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C04E1E32-DE76-4C85-AF5F-E288613DF62E}|RadioPlayer\\RadioPlayer.csproj|c:\\users\\sonan\\source\\repos\\network_programming\\radioplayer\\radioplayer\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C04E1E32-DE76-4C85-AF5F-E288613DF62E}|RadioPlayer\\RadioPlayer.csproj|solutionrelative:radioplayer\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C04E1E32-DE76-4C85-AF5F-E288613DF62E}|RadioPlayer\\RadioPlayer.csproj|C:\\Users\\Sonan\\source\\repos\\Network_Programming\\RadioPlayer\\radioplayer\\radioitemcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C04E1E32-DE76-4C85-AF5F-E288613DF62E}|RadioPlayer\\RadioPlayer.csproj|solutionrelative:radioplayer\\radioitemcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C04E1E32-DE76-4C85-AF5F-E288613DF62E}|RadioPlayer\\RadioPlayer.csproj|c:\\users\\sonan\\source\\repos\\network_programming\\radioplayer\\radioplayer\\playbackcenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C04E1E32-DE76-4C85-AF5F-E288613DF62E}|RadioPlayer\\RadioPlayer.csproj|solutionrelative:radioplayer\\playbackcenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{436BF31C-3005-4C67-9EC4-E481D77F044F}|Utility\\Utility.csproj|c:\\users\\sonan\\source\\repos\\network_programming\\radioplayer\\utility\\jsonhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{436BF31C-3005-4C67-9EC4-E481D77F044F}|Utility\\Utility.csproj|solutionrelative:utility\\jsonhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C04E1E32-DE76-4C85-AF5F-E288613DF62E}|RadioPlayer\\RadioPlayer.csproj|c:\\users\\sonan\\source\\repos\\network_programming\\radioplayer\\radioplayer\\radioitemcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C04E1E32-DE76-4C85-AF5F-E288613DF62E}|RadioPlayer\\RadioPlayer.csproj|solutionrelative:radioplayer\\radioitemcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C04E1E32-DE76-4C85-AF5F-E288613DF62E}|RadioPlayer\\RadioPlayer.csproj|c:\\users\\sonan\\source\\repos\\network_programming\\radioplayer\\radioplayer\\radiosavecontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C04E1E32-DE76-4C85-AF5F-E288613DF62E}|RadioPlayer\\RadioPlayer.csproj|solutionrelative:radioplayer\\radiosavecontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC129F35-0CE5-477C-B51B-BE8F78F56299}|RadioPlayBackLibrary\\RadioPlayBackLibrary.csproj|c:\\users\\sonan\\source\\repos\\network_programming\\radioplayer\\radioplaybacklibrary\\radioplayback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC129F35-0CE5-477C-B51B-BE8F78F56299}|RadioPlayBackLibrary\\RadioPlayBackLibrary.csproj|solutionrelative:radioplaybacklibrary\\radioplayback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66E9D312-1B12-415C-B500-E3C236DE4993}|RadioBrowserLibrary\\RadioBrowserLibrary.csproj|c:\\users\\sonan\\source\\repos\\network_programming\\radioplayer\\radiobrowserlibrary\\radiobrowser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66E9D312-1B12-415C-B500-E3C236DE4993}|RadioBrowserLibrary\\RadioBrowserLibrary.csproj|solutionrelative:radiobrowserlibrary\\radiobrowser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C04E1E32-DE76-4C85-AF5F-E288613DF62E}|RadioPlayer\\RadioPlayer.csproj|c:\\users\\sonan\\source\\repos\\network_programming\\radioplayer\\radioplayer\\itemselector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C04E1E32-DE76-4C85-AF5F-E288613DF62E}|RadioPlayer\\RadioPlayer.csproj|solutionrelative:radioplayer\\itemselector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "JsonHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Sonan\\source\\repos\\Network_Programming\\RadioPlayer\\Utility\\JsonHelper.cs",
+              "RelativeDocumentMoniker": "Utility\\JsonHelper.cs",
+              "ToolTip": "C:\\Users\\Sonan\\source\\repos\\Network_Programming\\RadioPlayer\\Utility\\JsonHelper.cs",
+              "RelativeToolTip": "Utility\\JsonHelper.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAkAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T16:26:15.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RadioItemControl.cs",
+              "DocumentMoniker": "C:\\Users\\Sonan\\source\\repos\\Network_Programming\\RadioPlayer\\RadioPlayer\\RadioItemControl.cs",
+              "RelativeDocumentMoniker": "RadioPlayer\\RadioItemControl.cs",
+              "ToolTip": "C:\\Users\\Sonan\\source\\repos\\Network_Programming\\RadioPlayer\\RadioPlayer\\RadioItemControl.cs",
+              "RelativeToolTip": "RadioPlayer\\RadioItemControl.cs",
+              "ViewState": "AgIAADwBAAAAAAAAAAAAAEgBAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T16:09:59.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RadioItemControl.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Sonan\\source\\repos\\Network_Programming\\RadioPlayer\\RadioPlayer\\RadioItemControl.cs",
+              "RelativeDocumentMoniker": "RadioPlayer\\RadioItemControl.cs",
+              "ToolTip": "C:\\Users\\Sonan\\source\\repos\\Network_Programming\\RadioPlayer\\RadioPlayer\\RadioItemControl.cs [Design]",
+              "RelativeToolTip": "RadioPlayer\\RadioItemControl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T15:18:12.458Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PlayBackCenter.cs",
+              "DocumentMoniker": "C:\\Users\\Sonan\\source\\repos\\Network_Programming\\RadioPlayer\\RadioPlayer\\PlayBackCenter.cs",
+              "RelativeDocumentMoniker": "RadioPlayer\\PlayBackCenter.cs",
+              "ToolTip": "C:\\Users\\Sonan\\source\\repos\\Network_Programming\\RadioPlayer\\RadioPlayer\\PlayBackCenter.cs",
+              "RelativeToolTip": "RadioPlayer\\PlayBackCenter.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAkwC4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T16:03:47.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Sonan\\source\\repos\\Network_Programming\\RadioPlayer\\RadioPlayer\\Form1.cs",
+              "RelativeDocumentMoniker": "RadioPlayer\\Form1.cs",
+              "ToolTip": "C:\\Users\\Sonan\\source\\repos\\Network_Programming\\RadioPlayer\\RadioPlayer\\Form1.cs",
+              "RelativeToolTip": "RadioPlayer\\Form1.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAzwBMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T15:10:07.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Sonan\\source\\repos\\Network_Programming\\RadioPlayer\\RadioPlayer\\Form1.cs",
+              "RelativeDocumentMoniker": "RadioPlayer\\Form1.cs",
+              "ToolTip": "C:\\Users\\Sonan\\source\\repos\\Network_Programming\\RadioPlayer\\RadioPlayer\\Form1.cs [Design]",
+              "RelativeToolTip": "RadioPlayer\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T15:09:47.513Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ItemSelector.cs",
+              "DocumentMoniker": "C:\\Users\\Sonan\\source\\repos\\Network_Programming\\RadioPlayer\\RadioPlayer\\ItemSelector.cs",
+              "RelativeDocumentMoniker": "RadioPlayer\\ItemSelector.cs",
+              "ToolTip": "C:\\Users\\Sonan\\source\\repos\\Network_Programming\\RadioPlayer\\RadioPlayer\\ItemSelector.cs",
+              "RelativeToolTip": "RadioPlayer\\ItemSelector.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T16:35:07.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RadioPlayBack.cs",
+              "DocumentMoniker": "C:\\Users\\Sonan\\source\\repos\\Network_Programming\\RadioPlayer\\RadioPlayBackLibrary\\RadioPlayBack.cs",
+              "RelativeDocumentMoniker": "RadioPlayBackLibrary\\RadioPlayBack.cs",
+              "ToolTip": "C:\\Users\\Sonan\\source\\repos\\Network_Programming\\RadioPlayer\\RadioPlayBackLibrary\\RadioPlayBack.cs",
+              "RelativeToolTip": "RadioPlayBackLibrary\\RadioPlayBack.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAwDMAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T16:36:57.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RadioBrowser.cs",
+              "DocumentMoniker": "C:\\Users\\Sonan\\source\\repos\\Network_Programming\\RadioPlayer\\RadioBrowserLibrary\\RadioBrowser.cs",
+              "RelativeDocumentMoniker": "RadioBrowserLibrary\\RadioBrowser.cs",
+              "ToolTip": "C:\\Users\\Sonan\\source\\repos\\Network_Programming\\RadioPlayer\\RadioBrowserLibrary\\RadioBrowser.cs",
+              "RelativeToolTip": "RadioBrowserLibrary\\RadioBrowser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T08:11:59.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RadioSaveControl.cs",
+              "DocumentMoniker": "C:\\Users\\Sonan\\source\\repos\\Network_Programming\\RadioPlayer\\RadioPlayer\\RadioSaveControl.cs",
+              "RelativeDocumentMoniker": "RadioPlayer\\RadioSaveControl.cs",
+              "ToolTip": "C:\\Users\\Sonan\\source\\repos\\Network_Programming\\RadioPlayer\\RadioPlayer\\RadioSaveControl.cs",
+              "RelativeToolTip": "RadioPlayer\\RadioSaveControl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T11:01:19.02Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
